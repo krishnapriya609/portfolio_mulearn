@@ -32,13 +32,9 @@ A personal portfolio website built using **React.js** to showcase my skills, edu
 This portfolio was developed as part of my web development learning journey to demonstrate my knowledge of React.js, frontend development, component-based architecture, and responsive web design.
 
 
-## 👩‍💻 About the Developer
+## 👩‍💻 Author
 
 **Krishnapriya A R**
-
-BTech Computer Science and Engineering Student
-
-Interested in Web Development, Programming, and Technology.
 
 
 ⭐ Thank you for visiting my portfolio! Feel free to explore my projects and connect with me.
